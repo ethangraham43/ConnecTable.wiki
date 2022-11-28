@@ -14,7 +14,7 @@
 * Users have a private profile with all of their reservations
 * Users can view their favorited restaurants as a list on their profile
 
-# 5. Cancel Reservations/Unfavorite Restaurants(1 days)
+# 5. Cancel Reservations/Unfavorite Restaurants(1 day)
 * Users can successfully unfavorite restaurants and cancel reservations
 
 # 6. Search Restaurants(3 days)
