@@ -1,1 +1,3 @@
 ## `HTML`
+
+* `Get/ StaticPagesController#root`
