@@ -6,52 +6,46 @@
     users: {
       1: {
         id: 1,
-        email: ethangraham43@gmail.com,
-        first
-        body: "bluebirds like blueberries",
-        authorId: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        firstName: 'Ethan',
+        lastName: 'Graham',
+        username: 'ethangraham43',
+        email: 'ethangraham43@gmail.com',
       }
     },
     restaurants: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      5: {
+        id: 5,
+        name: 'Kame',
+        cuisine: 'Japanese',
+        address: '330 8th Ave, New York, NY 10001'
+        phoneNumber: '(917) 391-8587',  
+        openTime: 11am
+        closeTime: 10pm     
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
     },
-    reservations: {
+    favorites: {
         1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
+           id: 1
+           userId: 1, 
+           restaurantId: 5
         }
     },
     reviews: {
         1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
+           id: 1
+           userId: 1, 
+           restaurantId: 5
+           rating: 5
         }
     },
-    favorites: {
+    reservations: {
         1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
+           id: 1
+           userId: 1, 
+           restaurantId: 5,
+           date: '12/2/22',
+           time: 8pm,
+           seats: 6
         }
     }
   },
