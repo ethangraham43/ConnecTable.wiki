@@ -11,5 +11,24 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- `has_many playlists`
+- `has_many reservations`
+- `has_many favorites`
+
+## `restaurants`
+| column name | data type | details |
+| ------------- | ------------- | --- |
+| `id`  | integer  | not null, primary key |
+| `name`  | string  | not null, indexed, unique |
+| `address` | string | not null, indexed, unique |
+| `phone_number` | string  | not null |
+| `open_time` | datetime | not null |
+| `close_time` | datetime | not null |
+| `cuisine` | string  | not null |
+| `description` | string  | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+- `has_many reservations`
 
