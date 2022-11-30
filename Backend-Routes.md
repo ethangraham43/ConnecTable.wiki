@@ -2,7 +2,7 @@
 
 * `Get/ StaticPagesController#root`
 
-# `API Endpoints`
+## API Endpoints
 
 ## `Users`
 * `GET /api/users/:id` - Show users profile
