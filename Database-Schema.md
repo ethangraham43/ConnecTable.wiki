@@ -36,7 +36,7 @@
 - `has_many reviews`
 
 
-## `favorites`
+## `reservations`
 | column name | data type | details |
 | ------------- | ------------- | --- |
 | `id`  | integer  | not null, primary key |
@@ -50,7 +50,7 @@
 - `belongs_to restaurant`
 - `belongs_to user`
 
-## `reservations`
+## `favorites`
 | column name | data type | details |
 | ------------- | ------------- | --- |
 | `id`  | integer  | not null, primary key |
