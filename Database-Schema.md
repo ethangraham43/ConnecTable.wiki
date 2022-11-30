@@ -47,9 +47,6 @@
 | `seats` | integer  | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- index on `username, unique: true`
-- index on `email, unique: true`
-- index on `session_token, unique: true`
 - `belongs_to restaurant`
 - `belongs_to user`
 
@@ -61,9 +58,6 @@
 | `restaurant_id`  | bigint  | not null, foreign key, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- index on `username, unique: true`
-- index on `email, unique: true`
-- index on `session_token, unique: true`
 - `belongs_to restaurant`
 - `belongs_to user`
 
