@@ -3,7 +3,7 @@
 
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
         body: "bluebirds like blueberries",
@@ -20,7 +20,7 @@
         authorId: 11,
       }
     },
-    users: {
+    restaurants: {
       11: {
         id: 11,
         username: "blue_macaw",       
@@ -44,8 +44,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 25 }
 }
