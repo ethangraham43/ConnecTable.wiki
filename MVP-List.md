@@ -4,7 +4,7 @@
 * Users can sign up, login and logout
 * Users can only view their own reservations and dashboard if they are logged in
 
-# 3. Create Reservations/Favorite Restaurants(3 days)
+# 3. Create Reservations and Favorite/Review Restaurants(3 days)
 * Users can select a time from the options provided on a restaurants profile
 * Users can confirm reservations on those available times
 * Users can select restaurants as personal favorites
@@ -14,7 +14,7 @@
 * Users have a private profile with all of their reservations
 * Users can view their favorited restaurants as a list on their profile
 
-# 5. Cancel Reservations/Unfavorite Restaurants(1 day)
+# 5. Cancel Reservations and Unfavorite/Unreview Restaurants(1 day)
 * Users can successfully unfavorite restaurants and cancel reservations
 
 # 6. Search Restaurants(3 days)
