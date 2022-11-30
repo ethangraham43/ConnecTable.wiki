@@ -6,6 +6,7 @@
     users: {
       1: {
         id: 1,
+        email: ethangraham43@gmail.com,
         body: "bluebirds like blueberries",
         authorId: 11,
       },
@@ -31,7 +32,21 @@
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
-    likes: {
+    reservations: {
+        1: {
+           id: 1, 
+           userId: 2,
+           chirpId: 1
+        }
+    },
+    reviews: {
+        1: {
+           id: 1, 
+           userId: 2,
+           chirpId: 1
+        }
+    },
+    favorites: {
         1: {
            id: 1, 
            userId: 2,
