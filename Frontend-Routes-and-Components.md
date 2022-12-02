@@ -1,4 +1,5 @@
-* `/` - splash
+* `/`
+* > `Splash`
 * `/login`
 * `/signup`
 * `/restaurants`
