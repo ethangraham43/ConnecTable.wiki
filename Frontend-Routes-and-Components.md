@@ -1,7 +1,5 @@
 * `/`
-* 
-***
-`Splash`
+> `*Splash`
 * `/login`
 * `/signup`
 * `/restaurants`
