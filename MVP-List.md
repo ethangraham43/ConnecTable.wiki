@@ -8,7 +8,7 @@
 * A dashboard of all of the restaurants in the users area, regardless of if the user is logged in
 
 
-# 4. Reservations(2 days)
+# 4. Reservations - CRUD(2 days)
 * Users can select a time from the options provided on a restaurants profile
 * Users can confirm reservations on those available times
 * Users can successfully cancel reservations
@@ -17,7 +17,7 @@
 # 5. Search (2.5 days)
 * Users can search for restaurants through text
 
-# 6. Ratings and Reviews(3 days)
+# 6. Ratings and Reviews - CRUD(3 days)
 * Users can select restaurants as personal favorites
 * Users can leave ratings and reviews for specific restaurants
 * Users can successfully unfavorite restaurants/delete reviews
