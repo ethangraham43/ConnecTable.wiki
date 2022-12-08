@@ -23,9 +23,9 @@
 | ------------- | ------------- | --- |
 | `id`  | integer  | not null, primary key |
 | `name`  | string  | not null, indexed, unique |
-| `cuisine` | string  | not null |
 | `address` | string | not null, indexed, unique |
-| `phone_number` | string  | not null |
+| `price_range` | string | not null |
+| `phone_number` | string  | not null, unique |
 | `open_time` | datetime | not null |
 | `close_time` | datetime | not null |
 | `description` | string  | optional |
@@ -73,4 +73,18 @@
 | `updated_at` | datetime | not null |
 - `belongs_to restaurant`
 - `belongs_to user`
+
+## `cuisines`
+| column name | data type | details |
+| ------------- | ------------- | --- |
+| `id`  | integer  | not null, primary key |
+| `name` | string | not null |
+
+## `restaurant cuisines`
+| column name | data type | details |
+| ------------- | ------------- | --- |
+| `id`  | integer  | not null, primary key |
+| `cuisine_id`  | integer  | not null, foreign key, indexed |
+| `restaurant_id`  | integer  | not null, foreign key, indexed |
+
 
