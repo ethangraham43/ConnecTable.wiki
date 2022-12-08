@@ -28,7 +28,7 @@
 | `phone_number` | string  | not null, unique |
 | `open_time` | datetime | not null |
 | `close_time` | datetime | not null |
-| `description` | string  | optional |
+| `description` | text  | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `has_many reservations`
