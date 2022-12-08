@@ -81,7 +81,7 @@
 | `id`  | integer  | not null, primary key |
 | `name` | string | not null |
 
-## `restaurant_cuisines`
+## `cuisine_restaurants`
 | column name | data type | details |
 | ------------- | ------------- | --- |
 | `id`  | integer  | not null, primary key |
