@@ -29,7 +29,7 @@
 | `open_time` | datetime | not null |
 | `close_time` | datetime | not null |
 | `description` | text  | optional |
-| `avg_rating` | string  | not null, unique |
+| `avg_rating` | float  | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `has_many reservations`
