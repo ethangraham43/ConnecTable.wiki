@@ -26,8 +26,10 @@
 | `address` | string | not null, indexed, unique |
 | `price_range` | string | not null |
 | `phone_number` | string  | not null, unique |
-| `open_time` | datetime | not null |
-| `close_time` | datetime | not null |
+| `open_time` | string | not null |
+| `close_time` | string | not null |
+| `cuisine` | string | not null |
+| `num_reviews` | string | not null |
 | `description` | text  | optional |
 | `avg_rating` | float  | not null |
 | `created_at` | datetime | not null |
@@ -74,18 +76,5 @@
 | `updated_at` | datetime | not null |
 - `belongs_to restaurant`
 - `belongs_to user`
-
-## `cuisines`
-| column name | data type | details |
-| ------------- | ------------- | --- |
-| `id`  | integer  | not null, primary key |
-| `name` | string | not null |
-
-## `cuisine_restaurants`
-| column name | data type | details |
-| ------------- | ------------- | --- |
-| `id`  | integer  | not null, primary key |
-| `cuisine_id`  | integer  | not null, foreign key, indexed |
-| `restaurant_id`  | integer  | not null, foreign key, indexed |
 
 
