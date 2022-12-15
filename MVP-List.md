@@ -17,11 +17,10 @@
 # 5. Search (2.5 days)
 * Users can search for restaurants through text
 
-# 6. Ratings and Reviews - _CRUD_(3 days)
+# 6. Ratings _CRUD_(3 days)
 * Users can select restaurants as personal favorites
-* Users can leave ratings and reviews for specific restaurants
-* Users can successfully unfavorite restaurants/delete reviews
-* Users can view their favorited restaurants as a list on their profile
+* Users can leave ratings for specific restaurants
+* Users can view their rated restaurants as a list on their profile
 
 # 7. Production ReadMe(.5 days)
 
