@@ -4,8 +4,8 @@
 * `/signup`
 * `/restaurants`
 * `/restaurants/:restaurantId`
-* `/restaurants/reviews`
-* `/users/:id/reservations`
-* `/reviews/:id`
+* `/users/:userId`
+* `/reservations/:reservationId/edit`
+
 
 
