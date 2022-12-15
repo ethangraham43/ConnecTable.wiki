@@ -4,18 +4,17 @@
 | `id`  | integer  | not null, primary key |
 | `first_name`  | string  | not null |
 | `last_name`  | string  | not null |
-| `username`  | string  | not null, indexed, unique |
+| `phone_number`  | string  | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
-| `password_digest` | string  | not null |
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index on `username, unique: true`
 - index on `email, unique: true`
+- index on `phone_number, unique: true`
 - index on `session_token, unique: true`
 - `has_many reservations`
 - `has_many favorited_restaurants`
-- `has_many reviews`
 
 
 ## `restaurants`
@@ -35,9 +34,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `has_many reservations`
+- `has_one_attached photo`
 - `has_many user_favorites` (through favorites)
-- `has_many reviews`
-
 
 ## `reservations`
 | column name | data type | details |
@@ -59,19 +57,6 @@
 | `id`  | integer  | not null, primary key |
 | `user_id`  | bigint  | not null, foreign key, indexed |
 | `restaurant_id`  | bigint  | not null, foreign key, indexed |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-- `belongs_to restaurant`
-- `belongs_to user`
-
-## `reviews`
-| column name | data type | details |
-| ------------- | ------------- | --- |
-| `id`  | integer  | not null, primary key |
-| `user_id`  | bigint  | not null, foreign key, indexed |
-| `restaurant_id`  | bigint  | not null, foreign key, indexed |
-| `rating`  | integer | not null, include: [1, 2, 3, 4, 5] |
-| `comment` | text  | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `belongs_to restaurant`
